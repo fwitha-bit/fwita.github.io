@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIZHA - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary-blue': '#0056b3',
+            'secondary-green': '#34d399',
+            'accent-blue': '#0ea5e9' 
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .float {
+      animation: float 6s ease-in-out infinite;
+    }
+  
+    /* Horizontal scroll styling */
+    .scroll-container {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+   scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+    .scroll-snap {
+      scroll-snap-type: x mandatory;
+    }
+    .scroll-snap-item {
+      scroll-snap-align: start;
+    }
+    home {
+      background-size: 0px;
+      background-position: 0%;
+    }
+
+    contact{
+      background-size: auto;
+      background-position: 0%;
+    }
+
+
+    
+
+  </style>
+</head>
+<body class="font-sans bg-blue-80">
+  <!-- Navigation -->
+  <nav class="bg-white py-3 px-6 shadow-sm rounded-full">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <div class="flex space-x-8"> 
+        <a href="#home" class="text-blue-600 font-medium">Home</a>
+        <a href="#porto" class="text-blue-600">Portfolio</a>
+        <a href="#work" class="text-blue-600">Work Experience</a>
+        <a href="#sosmed" class="text-blue-600">Social Media</a>
+        <a href="#contact" class="text-blue-600">Contact</a>
+      </div>
+      <div class="text-2xl font-bold text-primary-blue">
+        <a href="https://www.behance.net/cao_s_"> Bē </a></div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="py-16 px-6 from-blue-50 to-indigo-50 relative" style="background-image: url(aset/bghome.png); padding-top: 70px;padding-bottom: 120px;">
+    <div class="max-w-6xl mx-auto text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-primary-blue mb-4">Portofolio</h1>
+      <div class="relative inline-block">
+        <div class="">
+          <img src="/aset/header.png" alt="Art" class="w-full h-64 object-cover">
+        </div>
+        <div class="absolute -top-6 -right-6 w-14 h-14 flex items-center justify-center">
+          <img src="/aset/star.png" alt="star" class="w-full object-cover">
+        </div><div class="absolute -top-7 -left-9 w-20 flex items-center justify-center">
+          <img src="/aset/star.png" alt="star" class="w-full object-cover">
+        </div>
+        </div><div class="absolute  -left-1 w-20 flex items-center justify-center">
+          <img src="/aset/star.png" alt="star" class="w-full object-cover">
+        </div>
+        </div><div class="absolute top-0 -right-1 w-20 flex items-center justify-center">
+          <img src="/aset/star.png" alt="star" class="w-full object-cover">
+        </div>
+        </div><div class="absolute top-20 -right-1 w-20 flex items-center justify-center">
+          <img src="/aset/star.png" alt="star" class="w-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="sosmed" class="py-16 px-0 bg-white rounded-2xl">
+    <div class="flex justify-center">
+        <h2 class="text-3xl font-bold text-center md:text-center mb-6 text-primary-blue bg-white p-2 rounded-2xl border-4 border-primary-blue">About Me</h2>
+    </div>
+    <div class="max-w-6xl mx-auto">
+        <div class="bg-white border-4 border-primary-blue rounded-2xl px-6 p-6 shadow-xl">
+            <div class="flex flex-col md:flex-row items-center">
+              <div class="md:w-1/3 mb-6 md:mb-0">
+                  <img src="aset/ava.png" alt="Profile" class="rounded-2xl w-full">
+              </div>
+            <div class="md:w-2/3 md:pl-10">
+                <h3 class="text-2xl font-bold text-primary-blue mb-3">Graphic Design, UI/UX & Illustrator</h3>
+                <p class="mb-4 text-gray-700">
+                    Perkenalkan saya adalah seorang Digital Marketing yang mendalami khususnya pembuatan brand hingga brand tersebut growth dan stabil. Saya berkerja mulai dari 2016 hingga sekarang, cukup banyak project yang berhasil saya lewati dibekerja perusahaan baik secara individual maupun secara team.
+                </p>
+                  <div class="flex space-x-4 mt-4 justify-center md:justify-start">
+                      <a href="https://www.behance.net/cao_s_" class="text-primary-blue hover:text-secondary-green text-xl">Bē</a>
+                      <a href="mailto:fretidewiandini@gmail.com" class="text-primary-blue hover:text-secondary-green text-xl"><i class="fas fa-envelope"></i></a>
+                      <a href="www.linkedin.com/in/freti-dewi-andini-506629291" class="text-primary-blue hover:text-secondary-green text-xl"><i class="fab fa-linkedin-in"></i></a>
+                      <a href="https://github.com/fwitha-bit" class="text-primary-blue hover:text-secondary-green text-xl"><i class="fab fa-github-square"></i></a>
+                      <a href="https://www.instagram.com/cao.s__?igsh=MXYwbmg5dGxjczZuMw==" class="text-primary-blue hover:text-secondary-green text-xl"><i class="fab fa-instagram"></i></a>
+                      <a href="#" ><i><img src="aset/t.png" alt="Age" class="-right-3 mt-1 flex items-center object-cover">
+                  </div></i></a>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-0 ">
+      <img src="aset/line.png" alt="lineabout" class="background-size: cover;" style="padding-top: 90px; padding-bottom: 30px;">
+    </div>
+  </section>
+
+  <!-- Recent Work - Horizontal Scroll -->
+  <section id="work" style="background-image: url(aset/file.png); background-size: cover;" class="py-16 px-6 bg-white text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-2">
+        <div class="space-y-2">
+          <h2 class="text-4xl font-bold text-secondary-green text-left mb-12">Recent Work Project</h2>
+          <!-- Project 1 -->
+          <div class="flex-shrink-0 w-64 md:w-80 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item">
+            <p class="text-lg mb-6">
+              Visual branding and social media management, including promotional posters and content strategy.
+            </p>
+          </div>
+             <ul class="space-y-2 ">
+              <li class="flex items-center flex-shrink-0 w-64 md:w-80 bg-white text-primary-blue p-4 rounded-2xl scroll-snap-item">
+                <i class="w-9 mr-3"><img src="/aset/star.png" alt="star" class="w-full object-cover"></i>
+                <span class="text-primary-blue px-4 py-2 rounded-full font-medium">Graphic Design</span>
+              </li>
+              <li class="flex items-center flex-shrink-0 w-64 md:w-80 bg-white text-primary-blue p-4 rounded-2xl scroll-snap-item">
+                <i class=" w-9 mr-3"><img src="/aset/star.png" alt="star" class="w-full object-cover"></i>
+                <span class="text-primary-blue px-4 py-2 rounded-full font-medium">Figma</span>
+              </li>
+        </div>
+
+        <div>
+          <div class="scroll-container overflow-x-auto pb-15 snap-x scroll-snap">
+            <div class="flex space-x-6">          
+              <!-- Project 2 (Cheezybite) -->
+              <div class="flex-shrink-0 w-[100%] h-150 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item border-4 border-primary-blue">
+                <img src="aset\Rectangle 21-1.png" alt="Cheezybite" class="w-full h-64 object-cover rounded-xl mb-6">
+                <h3 class="text-3xl font-bold mb-2">Cheezybite</h3>
+                <p class="text-lg text-gray-600">cheese cake</p>
+              </div>
+              
+              <!-- Project 3 -->
+              <div class="flex-shrink-0 w-[100%] h-150 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item border-4 border-primary-blue">
+                <img src="aset\Rectangle 21.png" alt="Project 3" class="w-full h-64 object-cover rounded-xl mb-6">
+                <h3 class="text-3xl font-bold mb-2">Project 3</h3>
+                <p class="text-lg text-gray-600">Brand identity</p>
+              </div>
+              
+              <!-- Project 4 -->
+              <div class="flex-shrink-0 w-[100%] h-100 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item border-4 border-primary-blue">
+                <img src="aset/marketday.png" alt="Project 4" class="w-full h-64 object-cover rounded-xl mb-6">
+                <h3 class="text-3xl font-bold mb-2">Marketday</h3>
+                <p class="text-lg text-gray-600">Telkom University</p>
+              </div>
+
+              <div class="flex-shrink-0 w-[100%] h-100 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item border-4 border-primary-blue">
+                <img src="aset/hima2.png" alt="Project 4" class="w-full h-64 object-cover rounded-xl mb-6">
+                <h3 class="text-3xl font-bold mb-2">Himatisi</h3>
+                <p class="text-lg text-gray-600">posters esign</p>
+              </div>
+
+              <div class="flex-shrink-0 w-[100%] h-100 bg-white text-primary-blue p-8 rounded-2xl scroll-snap-item border-4 border-primary-blue">
+                <img src="aset/hima_kabinet.png" alt="Project 4" class="w-full h-64 object-cover rounded-xl mb-6">
+                <h3 class="text-3xl font-bold mb-2">Iteration</h3>
+                <p class="text-lg text-gray-600">Sosial media</p>
+              </div>
+            </div>
+        </div>
+        <!-- Scroll Indicators -->
+          <div class="flex justify-center mt-6 space-x-2">
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Role Section - Horizontal Scroll -->
+  <section class="py-16 px-0 bg-white">
+    <div>
+      <img src="aset/project.png" alt="garis" class="background-size: cover;">
+    </div>
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="flex justify-center space-x-6 mb-10">
+        <button class="bg-primary-blue text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition">Front end</button>
+        <button class="bg-primary-blue text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition">UI/UX</button>
+        <button class="bg-primary-blue text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition">Figma</button>
+      </div>
+      
+      <!-- Horizontal Scroll Container -->
+      <div class="scroll-container overflow-x-auto pb-6 snap-x scroll-snap">
+        <div class="flex space-x-6">
+          <!-- Mobile Design 1 -->
+          <div class="flex-shrink-0 w-[100%] h-100 scroll-snap-item">
+            <div class="bg-gray-100 rounded-2xl overflow-hidden h-full">
+              <img src="/aset/Joyo TANI.png" alt="joyo tani web" class="w-full h-full object-cover">
+            </div>
+          </div>
+          
+          <!-- Mobile Design 2 -->
+          <div class="flex-shrink-0 w-[100%] h-100 scroll-snap-item">
+            <div class="bg-gray-100 rounded-2xl overflow-hidden h-full">
+              <img src="aset/PENGPENG.png" alt="Eco" class="w-full h-full object-cover">
+            </div>
+          </div>
+          
+          <!-- Mobile Design 3 -->
+          <div class="flex-shrink-0 w-[100%] h-100 scroll-snap-item">
+            <div class="bg-gray-100 rounded-2xl overflow-hidden h-full">
+              <img src="aset/SIGAP.png" alt="Sigap telkom" class="w-full h-full object-cover">
+            </div>
+          </div>
+          
+          <!-- Mobile Design 4 -->
+          <div id=porto4 class="flex-shrink-0 w-[100%] h-100 scroll-snap-item">
+            <div class="bg-gray-100 rounded-2xl overflow-hidden h-full">
+              <img src="aset/POS LAUNDRY.png" alt="pos laundry" class="w-full h-full object-cover"><a href=""></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll Indicators -->
+        <div class="flex justify-center mt-6 space-x-2">
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+            <span class="w-3 h-3 bg-gray-400 rounded-full"></span>
+        </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+    <section id="porto" class="py-16 px-6 bg-white shadow-md rounded-2xl">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-2">
+            <div class="flex-container items-center mb-10">
+                <h2 class="text-3xl font-bold text-primary-blue">Portfolio</h2>
+                <h2 class="text-3xl font-bold text-secondary-green">Illustrator</h2>
+            </div>
+            <div class="w-26 -right-0">
+              <img src="aset/garis_illus.png" alt="garisilus">
+            </div>
+          </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="/aset/aset/Rectangle 29.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="/aset/aset/Rectangle 30.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="/aset/aset/Rectangle 33.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="/aset/aset/Rectangle 32.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="/aset/aset/Rectangle 31.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+                <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md">
+                <img src="aset/3.png" alt="Art" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+   
+   <!-- What's Next -->
+  <section id="contact" class="bg-gray-300 py-16 px-8" style="background-image: url(aset/bghome.png);">
+    <div class="bg-white rounded-2xl max-w-xl mx-auto text-center" style="padding-bottom: 30px; padding-top: 20px; padding-left: 40px; padding-right: 40px;">
+        <h3  class="text-2xl font-bold text-secondary-green mb-0">Whats Next</h3>
+        <h3 class="text-4xl font-bold text-primary-blue ">Lets work together</h3>
+        <p class="text-sm text-gray-700 mb-2">
+          If you'd like to talk about a project you want help with or need an advice about product design, just drop me a message at <a href="mailto:fretidewiandini@gmail.com" class="text-primary-blue hover:underline">fretidewiandini@gmail.com</a>. I'm currently Available for any design project. Thankyou
+        </p>
+        <button class="bg-secondary-green text-white px-10 py-0 rounded-full font-bold text-x hover:bg-green-800 transition">
+          <a href="mailto:fretidewiandini@gmail.com">GET IN TOUCH </a>
+        </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8">
+    <div class="max-w-6xl mx-auto text-center">
+      <p>&copy; 2026 fwitha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function adjustScale() {
+      const scale = window.innerWidth < 768 ? 0.8 : 1;
+      document.body.style.transform = `scale(${scale})`;
+      document.body.style.transformOrigin = 'top left';
+      document.body.style.width = `${100 / scale}%`;
+      document.body.style.height = `${100 / scale}%`;
+    }
+
+    window.addEventListener('load', adjustScale);
+    window.addEventListener('resize', adjustScale);
+  </script>
+</body>
+</html>
